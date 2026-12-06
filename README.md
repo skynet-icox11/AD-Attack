@@ -122,9 +122,11 @@ This confirms Kerberos (88), LDAP (389), SMB (445), and Global Catalog (3268) se
  
 
 
+<img width="1379" height="878" alt="image" src="https://github.com/user-attachments/assets/b78f936e-8a8f-44ab-b4e1-476c9133afe8" />
 
 
- 
+ <img width="1359" height="916" alt="image" src="https://github.com/user-attachments/assets/78e1bf22-c383-4c4b-9f7b-42942943c9bb" />
+
 
 
 Step 2: Confirm Domain Name and SID using enum4linux
@@ -143,7 +145,9 @@ Save full output for evidence:
 enum4linux -a <DC-IP> > enum4linux_output.txt
  
 
- 
+<img width="1698" height="1072" alt="image" src="https://github.com/user-attachments/assets/bbda742e-646d-4164-aeb5-f073d1d1c4d4" />
+
+<img width="1691" height="1064" alt="image" src="https://github.com/user-attachments/assets/a13060f7-d7c4-49af-b9f8-b1a7000f2977" />
 
 
 
@@ -155,6 +159,7 @@ kerbrute userenum -d lab.local --dc <DC-IP> userlist.txt
 
  
 
+<img width="1367" height="914" alt="image" src="https://github.com/user-attachments/assets/e46cb7b9-2811-4024-8820-49858586f36b" />
 
 
 
@@ -175,7 +180,9 @@ Enter the password for lowpriv_user when prompted. The tool will:
 •	Output the ticket as a crackable hash (format: $krb5tgs$23$...)
  
 
+<img width="1641" height="1081" alt="image" src="https://github.com/user-attachments/assets/b4d8d02d-dfa0-4c90-b7a8-bfbb69da06d1" />
 
+<img width="1407" height="253" alt="image" src="https://github.com/user-attachments/assets/8d6710d6-50dd-4550-bdae-81b9788e03b7" />
  
 
 Why This Works
@@ -212,26 +219,14 @@ Step 3: Record Results
 
 
 
+<img width="1653" height="1081" alt="image" src="https://github.com/user-attachments/assets/c7157532-6004-4dc0-95ec-ce64ce2614b4" />
 
- 
-
-
-
+<img width="1656" height="1089" alt="image" src="https://github.com/user-attachments/assets/f05e25fa-3708-4c2c-a25c-d37f2cfb8543" />
 
 
+<img width="1050" height="558" alt="image" src="https://github.com/user-attachments/assets/37e51fbc-f694-4499-958f-cbb8cafab45e" />
 
 
-
- 
-
-
-
-
-
-
-
-
- 
 
 Risk Rating — Cracking Stage: Critical if the password is cracked within a short timeframe (e.g., under one hour) using a standard wordlist — this quantifiably demonstrates weak password policy enforcement.
 ________________________________________
@@ -264,25 +259,18 @@ o	0x17 (RC4) — commonly associated with Kerberoasting activity, especially whe
 o	0x12 (AES256) — stronger, expected default on hardened environments.
  
 
+<img width="1591" height="1206" alt="image" src="https://github.com/user-attachments/assets/af3541d1-6e4a-44a2-8c1a-fb39f9730485" />
+
+<img width="1589" height="1192" alt="image" src="https://github.com/user-attachments/assets/6d8adf3c-0af9-4f42-b368-83d6d580c377" />
 
 
-
-
- 
-
-
-
-
-
+<img width="1581" height="1200" alt="image" src="https://github.com/user-attachments/assets/b239ab60-2ea7-46ec-9397-94a10ede1840" />
 
  
 
+<img width="1594" height="1206" alt="image" src="https://github.com/user-attachments/assets/4149f273-9ac5-49e3-8011-3e80e20e18d3" />
 
 
-
-
-
- 
 
 
 
@@ -293,8 +281,8 @@ ________________________________________
 
 9. Risk Assessment Summary
 
-Stage	Vulnerability / Activity	Risk Rating	Likelihood	Impact
-Information Gathering	User/domain enumeration via SMB/LDAP/Kerberos	Low–Informational	High	Low
+Stage	               Vulnerability / Activity	Risk Rating	                Likelihood	            Impact
+Information Gathering	User/domain enumeration via SMB/LDAP/Kerberos	Low–Informational	            High /  Low
 Exploitation (Kerberoasting)	Any authenticated user can request SPN tickets	High	High	Medium
 Password Cracking	Weak service account password	Critical	High	High
 Post-Exploitation	Privilege reuse / lateral movement	Critical (conditional on account rights)	Medium	High
